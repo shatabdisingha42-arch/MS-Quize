@@ -1,0 +1,5 @@
+{
+  "name": "MS Quiz",
+  "description": "A comprehensive multi-subject quiz application featuring progressive difficulty levels from 1 to 1000 and customizable sessions.",
+  "requestFramePermissions": []
+}
